@@ -14,6 +14,7 @@
   'use strict';
   if (window.Music) return;
   const noop = () => {};
+  if (!window.__FUN) { window.Music = { toggle: noop, setOn: noop, isOn: () => false, start: noop, isPlaying: () => false }; return; }
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) { window.Music = { toggle: noop, setOn: noop, isOn: () => false, start: noop }; return; }
 

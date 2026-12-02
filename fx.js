@@ -44,7 +44,7 @@
   window.FX = { burst };
 
   /* ───────── Tirai transisi halaman ───────── */
-  const wipe = $('.wipe');
+  const wipe = window.__FUN ? $('.wipe') : null;
   function clearWipe() {
     if (!wipe) return;
     wipe.classList.remove('out-anim');
@@ -182,7 +182,7 @@
 
   /* ───────── HEADER INTERAKTIF ───────── */
   const hero = $('#hero');
-  if (!hero) return;
+  if (!hero || !window.__FUN) return;
 
   // 1) pecah nama jadi huruf
   let idx = 0;

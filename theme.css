@@ -441,3 +441,55 @@ body:has(.ami-chat:not([hidden])) .physics-hint { display: none; }
 .ami.scared .ami-sweat { animation: amiSweat .5s ease-in infinite; }
 @keyframes amiSweat { from { translate: 0 -2px; opacity: 1; } to { translate: 2px 9px; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .ami.scared .ami-body, .ami.scared .ami-sweat { animation: none !important; } }
+
+/* ═══════════ Tombol mode ═══════════ */
+[hidden] { display: none !important; }
+.mode-toggle { position: fixed; left: 16px; bottom: 16px; z-index: 8000; display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px 9px 12px; border-radius: 999px; border: 2.5px solid var(--ink); background: var(--paper); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); font: 800 13px var(--font-body); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .15s, box-shadow .15s, background .2s; }
+.mode-toggle:hover { background: var(--yellow); transform: translate(-1px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.mode-toggle:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+.mode-toggle svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.lw-hrd { display: none; }
+
+/* ═══════════ MODE HRD: bersih, fokus pada hasil kerja ═══════════ */
+html[data-mode="hrd"] .lw-fun { display: none; }
+html[data-mode="hrd"] .lw-hrd { display: inline; }
+html[data-mode="hrd"] .marquee-clip, html[data-mode="hrd"] .hero-chip, html[data-mode="hrd"] .hero-bubble,
+html[data-mode="hrd"] .hero-scroll, html[data-mode="hrd"] .scroll-progress, html[data-mode="hrd"] #cursor-dot,
+html[data-mode="hrd"] #cursor-ring, html[data-mode="hrd"] .wipe, html[data-mode="hrd"] .blob, html[data-mode="hrd"] .hero-hi,
+html[data-mode="hrd"] #github, html[data-mode="hrd"] .section-eyebrow, html[data-mode="hrd"] .sfx-toggle,
+html[data-mode="hrd"] .music-toggle, html[data-mode="hrd"] .ami, html[data-mode="hrd"] .ami-chat,
+html[data-mode="hrd"] .physics-hint, html[data-mode="hrd"] .gate, html[data-mode="hrd"] .hero-eyebrow-dot { display: none !important; }
+html[data-mode="hrd"] * { rotate: none !important; }
+html[data-mode="hrd"] .reveal, html[data-mode="hrd"] .rev,
+html[data-mode="hrd"] .hero-eyebrow, html[data-mode="hrd"] .hero-role, html[data-mode="hrd"] .hero-desc,
+html[data-mode="hrd"] .hero-actions, html[data-mode="hrd"] .hero-stats, html[data-mode="hrd"] .hero-name .ch,
+html[data-mode="hrd"] .hero-photo, html[data-mode="hrd"] .nav {
+  animation: none !important; opacity: 1 !important; transform: none !important; translate: none !important; transition-delay: 0s !important;
+}
+/* urutan: hero → proyek → skill → tentang → kontak */
+html[data-mode="hrd"] body { display: flex; flex-direction: column; }
+html[data-mode="hrd"] .hero { order: 0; }
+html[data-mode="hrd"] #projects { order: 1; }
+html[data-mode="hrd"] #skills { order: 2; }
+html[data-mode="hrd"] #about { order: 3; }
+html[data-mode="hrd"] #contact { order: 4; }
+html[data-mode="hrd"] .footer { order: 5; }
+/* tanpa gelombang & hiasan */
+html[data-mode="hrd"] .section-alt::before, html[data-mode="hrd"] .section-alt::after { display: none !important; }
+html[data-mode="hrd"] .section-alt { border-top: var(--bw) solid var(--ink); border-bottom: var(--bw) solid var(--ink); padding-block: 64px; }
+html[data-mode="hrd"] .section { padding-block: 64px; }
+/* hero ringkas */
+html[data-mode="hrd"] .hero { min-height: 0; padding-top: calc(var(--nav-h, 72px) + 34px); padding-bottom: 44px; }
+html[data-mode="hrd"] .hero-grid { align-items: center; gap: 28px; }
+html[data-mode="hrd"] .hero-visual { min-height: 0; }
+html[data-mode="hrd"] .hero-photo { max-width: 300px; margin-inline: auto; }
+html[data-mode="hrd"] .hero-h1 { font-size: clamp(42px, 6.4vw, 70px); }
+html[data-mode="hrd"] .hero-stat { box-shadow: 3px 3px 0 var(--ink); }
+html[data-mode="hrd"] .section-title { margin-top: 0; }
+@media (max-width: 860px) {
+  html[data-mode="hrd"] .hero-visual { order: 2; }
+  html[data-mode="hrd"] .hero-photo { max-width: 210px; }
+  html[data-mode="hrd"] .hero { padding-top: calc(var(--nav-h, 72px) + 22px); }
+  html[data-mode="hrd"] .mode-toggle { left: auto; right: 12px; bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .mode-toggle { transition: none; } }

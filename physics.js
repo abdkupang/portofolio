@@ -13,6 +13,7 @@
 ───────────────────────────────────────────────────── */
 (function () {
   'use strict';
+  if (!window.__FUN) return;
 
   const fine   = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

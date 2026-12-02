@@ -11,6 +11,7 @@
   const root = document.documentElement;
   let resolve = () => {};
   window.GateReady = new Promise(r => { resolve = r; });
+  if (!window.__FUN) return resolve();
 
   let seen = false;
   try { seen = sessionStorage.getItem('gate-done') === '1'; } catch (_) {}

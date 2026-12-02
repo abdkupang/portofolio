@@ -11,6 +11,7 @@
 ═══════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
+  if (!window.__FUN) return;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const sfx = (n, a) => { try { window.SFX && window.SFX.play(n, a); } catch (_) {} };
   const $ = (s, r) => (r || document).querySelector(s);

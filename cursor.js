@@ -12,6 +12,7 @@
 ═══════════════════════════════════════════════════════ */
 (function () {
   'use strict';
+  if (!window.__FUN) return;
   if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
 
   const dot  = document.getElementById('cursor-dot')  || document.getElementById('cd');

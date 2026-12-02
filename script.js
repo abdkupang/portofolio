@@ -554,3 +554,12 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Fire event so physics.js can init after dynamic content is rendered */
   setTimeout(() => window.dispatchEvent(new Event('portfolioRendered')), 300);
 });
+
+/* tombol Unduh CV: tampil hanya kalau file cv.pdf memang ada di situs */
+(function () {
+  const b = document.getElementById('cvBtn');
+  if (!b || !window.fetch) return;
+  fetch('cv.pdf', { method: 'HEAD' }).then(r => {
+    if (r.ok && /pdf/i.test(r.headers.get('content-type') || '')) b.hidden = false;
+  }).catch(() => {});
+})();

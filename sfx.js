@@ -14,6 +14,7 @@
 (function () {
   'use strict';
   if (window.SFX) return;
+  if (!window.__FUN) { window.SFX = { play() {}, vibrate() {}, wake() {}, running: () => false, isEnabled: () => false, setEnabled() {} }; return; }
 
   const noop = () => {};
   const AC = window.AudioContext || window.webkitAudioContext;
