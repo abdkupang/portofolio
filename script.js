@@ -111,7 +111,7 @@ function renderSkills() {
 function renderFeatured() {
   const list = document.getElementById('featuredList');
   if (!list) return;
-  const featured = PROJECTS.filter(p => p.featured).slice(0, 3);
+  const featured = PROJECTS.filter(p => p.featured).sort((a, b) => (a.featuredRank || 99) - (b.featuredRank || 99)).slice(0, 3);
 
   list.innerHTML = featured.map((p, i) => `
     <article class="featured-item reveal" style="--d:${(i*.1).toFixed(2)}s">

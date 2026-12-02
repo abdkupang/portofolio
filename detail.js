@@ -185,7 +185,7 @@ function renderDetail() {
             src="image/${p.folder}/desktop.webp"
             alt="${p.title} — tampilan desktop"
             loading="lazy" decoding="async"
-            onerror="this.parentElement.style.background='#e8e7e2';this.style.display='none'">
+            onerror="var v=this.closest('.d-visual');if(v){v.style.display='none';if(v.nextElementSibling)v.nextElementSibling.style.display='none'}">
         </div>
 
         ${p.hasMobile ? `

@@ -73,3 +73,26 @@
   .d-progress { max-width: none; }
   .d-cta .btn { flex: 1; }
 }
+@media (max-width: 600px) {
+  .page { padding: calc(var(--nav-h) + 22px) 14px 96px; }
+  .back-row { margin-bottom: 22px; }
+  .back-btn, .top-actions .btn { padding: 8px 14px; font-size: 13px; }
+  .d-header { margin-bottom: 24px; }
+  .d-title { font-size: clamp(28px, 9vw, 40px); line-height: 1.08; overflow-wrap: anywhere; }
+  .d-subtitle { font-size: 16px; margin-bottom: 16px; }
+  .d-progress { padding: 8px 12px; gap: 10px; }
+  .d-progress-label { font-size: 18px; }
+  .d-visual { padding: 10px; border-radius: 18px; box-shadow: 5px 5px 0 var(--ink); }
+  .d-desktop { border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); }
+  .d-mobile { right: 18px; bottom: 18px; width: 22%; min-width: 58px; border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); }
+  .d-visual-caption { font-size: 17px; margin-bottom: 26px; }
+  .d-readme { padding: 18px 16px; box-shadow: 4px 4px 0 var(--ink); margin-bottom: 28px; }
+  .d-readme-content { font-size: 15px; line-height: 1.7; }
+  .d-readme-content h1 { font-size: 24px; }
+  .d-readme-content h2 { font-size: 20px; margin-top: 26px; padding-top: 18px; }
+  .d-readme-content pre { padding: 14px; border-radius: 12px; }
+  .d-readme-content pre code { font-size: 12px; }
+  .d-readme-content .md-table th, .d-readme-content .md-table td { padding: 8px 10px; font-size: 13px; white-space: nowrap; }
+  .d-cta { flex-direction: column; }
+  .d-cta .btn { width: 100%; justify-content: center; }
+}

@@ -91,7 +91,8 @@ productivity_stats -- Daily productivity data
     github: "https://github.com/abdkupang/autopost",
     hasMobile: true,
     folder: "autopost",
-    featured: false,
+    featured: true,
+    featuredRank: 2,
     tags: {
       primary: ["PHP", "Discord API", "Midtrans"],
       full: ["PHP 8.x", "MySQL", "Discord API v10", "Midtrans", "Fonnte WhatsApp", "PWA", "SSE Real-time", "PHPMailer", "OAuth2", "JavaScript"]
@@ -427,7 +428,8 @@ Platform social media untuk berbagi video, reels, dan stories — dibangun denga
     github: "https://github.com/abdkupang/fs-31",
     hasMobile: true,
     folder: "fs31",
-    featured: false,
+    featured: true,
+    featuredRank: 3,
     tags: {
       primary: ["PHP", "K-Means", "Bootstrap 5"],
       full: ["PHP Native", "MySQL", "Bootstrap 5.3", "FontAwesome 6.4", "Composer", "PhpSpreadsheet", "mPDF", "PDO", "K-Means Algorithm"]
@@ -523,7 +525,8 @@ Aplikasi web e-commerce untuk penjualan aksesoris secara online. Dibangun menggu
     github: "https://github.com/abdkupang/rekam-medis",
     hasMobile: true,
     folder: "rekam-medis",
-    featured: false,
+    featured: true,
+    featuredRank: 1,
     tags: {
       primary: ["PHP", "MySQL", "FontAwesome"],
       full: ["PHP 7.4+", "MySQL", "MariaDB", "HTML5", "CSS3", "JavaScript ES6", "FontAwesome 6", "Google Fonts"]
@@ -925,7 +928,7 @@ docker-compose exec backend php artisan migrate --seed
     github: "https://github.com/abdkupang/PulseDesk",
     hasMobile: true,
     folder: "PulseDesk",
-    featured: true,
+    featured: false,
     tags: {
       primary: ["Next.js 15", "NestJS", "Claude AI"],
       full: ["Next.js 15", "TypeScript", "NestJS", "Prisma ORM", "PostgreSQL 16", "Redis", "MinIO", "Tailwind CSS", "Framer Motion", "Zustand", "React Query", "Anthropic Claude", "Docker", "Turborepo", "GitHub Actions"]
@@ -1042,7 +1045,7 @@ npm run dev
     github: "https://github.com/abdkupang/langithari",
     hasMobile: true,
     folder: "langithari",
-    featured: true,
+    featured: false,
     tags: {
       primary: ["Next.js 15", "OpenWeatherMap", "Clerk Auth"],
       full: ["Next.js 15", "TypeScript", "Tailwind CSS", "Framer Motion", "GSAP", "Lenis", "Zustand", "TanStack Query v5", "Prisma ORM", "PostgreSQL", "Clerk Auth", "Upstash Redis", "Recharts", "React Leaflet", "Vercel"]
@@ -1172,7 +1175,7 @@ php artisan serve
     github: "https://github.com/abdkupang/ruangbaca",
     hasMobile: true,
     folder: "ruangbaca",
-    featured: true,
+    featured: false,
     tags: {
       primary: ["Next.js 15", "Supabase", "TypeScript"],
       full: ["Next.js 15", "TypeScript", "Tailwind CSS v3", "ShadCN UI", "Radix UI", "Framer Motion", "GSAP", "Lenis", "Zustand", "TanStack Query v5", "Supabase Auth", "Supabase Storage", "PostgreSQL", "Recharts", "Zod", "reCAPTCHA v3", "Vercel"]
@@ -1228,6 +1231,102 @@ npm install && cp .env.local.example .env.local
 # Jalankan migration di Supabase SQL Editor
 npm run dev
 \`\`\``
+  },
+  {
+    id: "bstation-creator",
+    title: "Bstation Creator",
+    subtitle: "Landing Page Pendaftaran Kreator",
+    desc: "Landing page statis untuk mengajak kreator bergabung ke program Bstation Creator: info kategori, syarat, hadiah, FAQ, dan maskot interaktif. Live di abdkupang.my.id.",
+    status: "done",
+    progress: 100,
+    github: "https://github.com/abdkupang",
+    hasMobile: false,
+    folder: "bstation-creator",
+    featured: false,
+    tags: {
+      primary: ["HTML","CSS","JavaScript"],
+      full: ["HTML5","CSS3","JavaScript","Web Audio API","Vercel","SEO (sitemap, robots)"]
+    },
+    readme: `# Bstation Creator — Landing Page
+
+Landing page untuk mengajak kreator konten mendaftar ke program Bstation Creator. Live: [abdkupang.my.id](https://abdkupang.my.id)
+
+## Isi Halaman
+
+- Kategori konten dan jalur AI
+- Level kreator: Bstation Biru (100–999 pengikut) dan Pink (1K+)
+- Syarat: 4 video minimal 1 menit dengan #TrendingHunt, 1 video per minggu
+- Hadiah: Weekly hingga 50K, MAC hingga 300K
+- Penilaian: 80% views + 20% komentar/like
+- FAQ dan tombol kontak (WhatsApp, Instagram, TikTok, Facebook)
+
+## Fitur Teknis
+
+- Tampilan bertema HUD game biru
+- Maskot interaktif "Kilau"
+- Layar masuk dengan pilihan musik atau tanpa musik
+- Responsif mobile, sitemap dan robots untuk SEO`
+  },
+  {
+    id: "rhyo-landing",
+    title: "Rhyo Creator Landing",
+    subtitle: "Landing Page Ambassador Bstation",
+    desc: "Landing page untuk ambassador Bstation Creator, Rhyo, dengan identitas sendiri: maskot TV, tema game HUD biru, dan elemen yang bisa digeser, dilempar, dan dihancurkan. Live di rhyo.my.id.",
+    status: "done",
+    progress: 100,
+    github: "https://github.com/abdkupang",
+    hasMobile: false,
+    folder: "rhyo-landing",
+    featured: false,
+    tags: {
+      primary: ["HTML","CSS","JavaScript"],
+      full: ["HTML5","CSS3","JavaScript","Canvas / Physics","Web Audio API","Vercel"]
+    },
+    readme: `# Rhyo — Landing Page Ambassador
+
+Landing page undangan program Bstation Creator atas nama ambassador Rhyo, dengan identitas visual sendiri. Live: [rhyo.my.id](https://rhyo.my.id)
+
+## Fitur
+
+- Konten program yang sama dengan Bstation Creator, dikemas ulang dengan identitas Rhyo
+- Kode referral dan kontak langsung (Instagram dan WhatsApp)
+- Maskot TV yang bisa dibanting, dilempar, dan dipukul
+- Elemen halaman yang bisa digeser dan dihancurkan
+- Tema game HUD biru dan efek suara
+
+## Teknologi
+
+HTML, CSS, dan JavaScript murni tanpa framework, di-deploy di Vercel.`
+  },
+  {
+    id: "fs31-landing",
+    title: "FS31 Landing Page",
+    subtitle: "Website Sekolah Sepak Bola",
+    desc: "Landing page FS 31 Soccer School Makassar: profil sekolah, galeri, formation board yang bisa digeser, dan beberapa minigame sepak bola. Live di fs31.my.id.",
+    status: "done",
+    progress: 100,
+    github: "https://github.com/abdkupang/fs31-landing",
+    hasMobile: false,
+    folder: "fs31-landing",
+    featured: false,
+    tags: {
+      primary: ["HTML","CSS","JavaScript"],
+      full: ["HTML5","CSS3","JavaScript","Canvas","Web Audio API","Vercel"]
+    },
+    readme: `# FS31 Soccer School — Landing Page
+
+Website promosi FS 31 Soccer School Makassar, terdaftar di ASKOT PSSI Makassar. Live: [fs31.my.id](https://fs31.my.id)
+
+## Fitur
+
+- Profil sekolah, galeri, dan info kelompok umur U8 sampai U16
+- Formation board dengan pemain yang bisa digeser
+- Minigame: Manager, Pelatih, Penalti, Sprint, dan game sepak bola ringan dengan 4 jersey FS31
+- Efek suara, FAQ, dan tombol WhatsApp pendaftaran
+
+## Teknologi
+
+HTML, CSS, dan JavaScript murni, di-deploy di Vercel. Aset gambar dari repo fs-31.`
   }
 ];
 
@@ -1245,7 +1344,7 @@ const PERSON = {
   born: "Kupang, 21 Des 2004",
   university: "Univ. Dipa Makassar",
   major: "S1 Teknik Informatika",
-  stats: { exp: "2+", projects: "22+", clients: "10+" }
+  stats: { exp: "2+", projects: "25+", clients: "10+" }
 };
 
 const SKILLS = [
